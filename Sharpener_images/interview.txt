@@ -1,0 +1,99 @@
+Q 1. Print this pattern 
+*
+**
+***
+****
+*****
+Sol.
+for(let i=1;i<=5;i++){
+
+Let str ="";
+for(let j=1; j<i; i++){
+str+="*";
+}
+console.log(str);
+}
+
+
+
+
+
+Q 2. Print this pattern
+1 2 3 4 5
+1 2 3 4
+1 2 3
+1 2 
+1
+Sol. 
+for(let a=5;a>=1;a--){
+  let str="";
+  for(b=1;b<=a;b++){
+    str+=b;
+  }
+  console.log(str);
+}
+
+
+
+
+
+Q 3. Print this pattern
+*****
+****
+***
+**
+*
+Sol. 
+for(x=5;x>=1;x--){
+  let str = "";
+  for(y=1;y<=x;y++){
+    str+="*";
+  }
+  console.log(str);
+}
+
+
+Q. 4 Return the sum of all elements of this array.
+Arr[] = {2, 3, 1, 6 ,7, 1, 8}
+Sol. 
+let arr = [2, 3, 1, 6, 7, 1, 8];
+let sum = 0;
+
+for (let i = 0; i < arr.length; i++) {
+  sum += arr[i];
+}
+
+console.log(sum); 
+
+
+
+
+Q. 5 print all elements of this array except the element 1.
+Arr[] = {2, 3, 1, 6 ,7, 1, 8}
+Sol.
+
+let arr = [2, 3, 1, 6, 7, 1, 8];
+
+for (let i = 0; i < arr.length; i++) {
+  if (arr[i] !== 1) {
+    console.log(arr[i]);
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
